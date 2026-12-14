@@ -6,7 +6,7 @@ const base = process.env.BASE_PATH || '/'
 
 export default defineConfig({
   title: '秀秀的笔记',
-  description: 后端 · Agent · 大模型 · 算法 —— 记录持续扩展技术边界的过程
+  description: '后端 · Agent · 大模型 · 算法 —— 记录持续扩展技术边界的过程',
   base,
   lang: 'zh-CN',
   cleanUrls: true,
