@@ -1,0 +1,11 @@
+/* 表格横向滚动，避免宽表把正文撑破 */
+.vp-doc table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+/* 深色模式下图片不刺眼 */
+.dark .vp-doc img {
+  opacity: 0.92;
+}
