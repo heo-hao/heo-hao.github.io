@@ -6,7 +6,7 @@ const base = process.env.BASE_PATH || '/'
 
 export default defineConfig({
   title: '秀秀的笔记',
-  description: '前端视角看后端：Vue3、TypeScript、Spring Boot 与工程化实践',
+  description: 后端 · Agent · 大模型 · 算法 —— 记录持续扩展技术边界的过程
   base,
   lang: 'zh-CN',
   cleanUrls: true,
