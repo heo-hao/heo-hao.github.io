@@ -15,7 +15,7 @@ const body = raw.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '')
 // 图片改成博客上的绝对地址，各平台都能直接加载
 const bodyNoH1 = body
   .replace(/^\s*#\s+.*\r?\n/, '')
-  .replace(/\]\(\/images\//g, `](https://${process.env.BLOG_HOST || 'shelden-hao.github.io'}/blog/images/`)
+  .replace(/\]\(\/images\//g, `](https://${process.env.BLOG_HOST || 'heo-hao.github.io'}/images/`)
 
 
 // 极简 frontmatter 解析，只需要标量

@@ -4,7 +4,7 @@ import { useData } from 'vitepress'
 
 // 填好这三项后评论区自动生效，漏填则整块不渲染。
 // repo 需要是公开仓库，并在 https://giscus.app 安装 App、开启 Discussions。
-const REPO = 'Shelden-Hao/blog'
+const REPO = 'heo-hao/heo-hao.github.io'
 const REPO_ID = ''
 const CATEGORY_ID = ''
 

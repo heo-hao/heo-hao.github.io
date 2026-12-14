@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 
-// 部署到 GitHub Pages 项目页时，base 需要是 '/<仓库名>/'
-// 本地开发不需要设置；CI 里由 workflow 通过 BASE_PATH 注入。
+// 仓库名是 heo-hao.github.io（用户站），站点在根路径，base 保持 '/'
+// 若以后又改回项目页（/<repo>/），用 BASE_PATH 环境变量覆盖。
 const base = process.env.BASE_PATH || '/'
 
 export default defineConfig({

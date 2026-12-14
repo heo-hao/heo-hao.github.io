@@ -29,9 +29,6 @@ jobs:
         run: npm ci
 
       - name: Build
-        # 项目页需要 /<仓库名>/；若仓库名是 <用户名>.github.io，去掉 BASE_PATH
-        env:
-          BASE_PATH: /${{ github.event.repository.name }}/
         run: npm run build
 
       - uses: actions/configure-pages@v5
