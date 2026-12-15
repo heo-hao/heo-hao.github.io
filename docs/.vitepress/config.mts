@@ -34,6 +34,10 @@ export default defineConfig({
           collapsed: false,
           items: [
             {
+              text: 'Java 线程池深度解析：七大参数、执行流程、线程数配置、拒绝策略与线上调优',
+              link: '/posts/java-thread-pool'
+            },
+            {
               text: '乐观锁、悲观锁、MySQL 并发控制',
               link: '/posts/mysql-optimistic-pessimistic-lock'
             }

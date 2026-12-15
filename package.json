@@ -10,5 +10,8 @@
   "devDependencies": {
     "marked": "^18.4.1",
     "vitepress": "^1.6.4"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0"
   }
 }

@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: 看最新一篇
-      link: /posts/mysql-optimistic-pessimistic-lock
+      link: /posts/java-thread-pool
     - theme: alt
       text: 全部文章
       link: /posts/
