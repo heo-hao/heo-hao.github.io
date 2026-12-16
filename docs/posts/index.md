@@ -4,5 +4,6 @@
 
 ## 后端并发控制
 
+- [ThreadLocal 深度解析：Key 是弱引用为什么还会内存泄漏？](./java-threadlocal.md) —— 从 ThreadLocalMap 源码到内存泄漏、线程池串数据与 TTL，一次讲透 15 个高频追问。
 - [Java 线程池深度解析：七大参数、执行流程、线程数配置、拒绝策略与线上调优](./java-thread-pool.md) —— 从源码执行流程到线上调优、OOM 与 Agent 并发，16 个高频追问一次讲透。
 - [乐观锁、悲观锁、MySQL 并发控制](./mysql-optimistic-pessimistic-lock.md) —— 7 个高频问题，从 CAS 到分布式锁，附任务状态流转的工程实践。
