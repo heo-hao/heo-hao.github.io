@@ -46,6 +46,16 @@ export default defineConfig({
               link: '/posts/mysql-optimistic-pessimistic-lock'
             }
           ]
+        },
+        {
+          text: 'AI Agent 工程',
+          collapsed: false,
+          items: [
+            {
+              text: '高并发场景下，Agent 服务怎么设计？',
+              link: '/posts/agent-high-concurrency'
+            }
+          ]
         }
       ]
     },

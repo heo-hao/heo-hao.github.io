@@ -2,6 +2,10 @@
 
 按系列归类。每篇都尽量写清"为什么"，而不只是"怎么做"。
 
+## AI Agent 工程
+
+- [高并发场景下，Agent 服务怎么设计？从 500 QPS 接入到有界并发的完整拆解](./agent-high-concurrency.md) —— 500 QPS × 30 秒为什么不能同步跑？用容量估算、Outbox、有界并发、租约与 Checkpoint 讲透高并发 Agent 服务。
+
 ## 后端并发控制
 
 - [ThreadLocal 深度解析：Key 是弱引用为什么还会内存泄漏？](./java-threadlocal.md) —— 从 ThreadLocalMap 源码到内存泄漏、线程池串数据与 TTL，一次讲透 15 个高频追问。
