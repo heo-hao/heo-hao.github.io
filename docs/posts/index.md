@@ -2,6 +2,10 @@
 
 按系列归类。每篇都尽量写清"为什么"，而不只是"怎么做"。
 
+## 大模型面试题解
+
+- [KV Cache 与前缀缓存深度解析：从 Prefill/Decode 到 PagedAttention、RadixAttention 与企业级 Prompt Caching](./kv-cache-prefix-caching.md) —— 从 O(n³) 到 O(n²)、512 KiB/token 的显存账本，到 Prefix Caching、RAG 固定排序、PagedAttention 与 GQA/MLA，8 个追问问透 KV Cache 与 Prompt Caching。
+
 ## AI Agent 工程
 
 - [高并发场景下，Agent 服务怎么设计？从 500 QPS 接入到有界并发的完整拆解](./agent-high-concurrency.md) —— 500 QPS × 30 秒为什么不能同步跑？用容量估算、Outbox、有界并发、租约与 Checkpoint 讲透高并发 Agent 服务。

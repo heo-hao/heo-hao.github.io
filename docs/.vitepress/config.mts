@@ -56,6 +56,16 @@ export default defineConfig({
               link: '/posts/agent-high-concurrency'
             }
           ]
+        },
+        {
+          text: '大模型面试题解',
+          collapsed: false,
+          items: [
+            {
+              text: 'KV Cache 与前缀缓存深度解析',
+              link: '/posts/kv-cache-prefix-caching'
+            }
+          ]
         }
       ]
     },
