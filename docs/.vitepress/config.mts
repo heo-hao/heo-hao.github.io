@@ -66,6 +66,16 @@ export default defineConfig({
               link: '/posts/kv-cache-prefix-caching'
             }
           ]
+        },
+        {
+          text: '深度学习基础',
+          collapsed: false,
+          items: [
+            {
+              text: '卷积的「数值层」：输出尺寸、Padding/Stride 反推与感受野',
+              link: '/posts/cnn-conv-arithmetic'
+            }
+          ]
         }
       ]
     },

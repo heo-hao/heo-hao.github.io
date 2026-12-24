@@ -6,6 +6,10 @@
 
 - [KV Cache 与前缀缓存深度解析：从 Prefill/Decode 到 PagedAttention、RadixAttention 与企业级 Prompt Caching](./kv-cache-prefix-caching.md) —— 从 O(n³) 到 O(n²)、512 KiB/token 的显存账本，到 Prefix Caching、RAG 固定排序、PagedAttention 与 GQA/MLA，8 个追问问透 KV Cache 与 Prompt Caching。
 
+## 深度学习基础
+
+- [卷积的「数值层」：从输出尺寸公式到 Padding/Stride 反推、感受野与参数量](./cnn-conv-arithmetic.md) —— 一个公式 O = ⌊(N − K + 2P)/S⌋ + 1，讲透 Padding 反推、Stride 选择、floor 丢数据、代码验证、感受野/参数量与 1×1、深度可分离、空洞、转置卷积，附 12 个高频追问。
+
 ## AI Agent 工程
 
 - [高并发场景下，Agent 服务怎么设计？从 500 QPS 接入到有界并发的完整拆解](./agent-high-concurrency.md) —— 500 QPS × 30 秒为什么不能同步跑？用容量估算、Outbox、有界并发、租约与 Checkpoint 讲透高并发 Agent 服务。
