@@ -100,7 +100,7 @@ export default defineConfig({
     sidebarMenuLabel: '目录',
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/Shelden-Hao' }
+      { icon: 'github', link: 'https://github.com/heo-hao' }
     ],
 
     footer: {
