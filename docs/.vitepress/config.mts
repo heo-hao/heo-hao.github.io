@@ -64,6 +64,10 @@ export default defineConfig({
             {
               text: 'KV Cache 与前缀缓存深度解析',
               link: '/posts/kv-cache-prefix-caching'
+            },
+            {
+              text: 'temperature=0 就稳定了吗？大模型解码与采样参数',
+              link: '/posts/llm-decoding-sampling'
             }
           ]
         },

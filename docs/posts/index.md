@@ -5,6 +5,7 @@
 ## 大模型面试题解
 
 - [KV Cache 与前缀缓存深度解析：从 Prefill/Decode 到 PagedAttention、RadixAttention 与企业级 Prompt Caching](./kv-cache-prefix-caching.md) —— 从 O(n³) 到 O(n²)、512 KiB/token 的显存账本，到 Prefix Caching、RAG 固定排序、PagedAttention 与 GQA/MLA，8 个追问问透 KV Cache 与 Prompt Caching。
+- [temperature=0 就稳定了吗？大模型解码方式与采样参数一次讲透](./llm-decoding-sampling.md) —— 从 Greedy、Beam、Top-k、Top-p、Temperature 到「temperature=0 为什么还会飘」、投机解码与参数速查表，附 12 个追问和手算题。
 
 ## 深度学习基础
 
